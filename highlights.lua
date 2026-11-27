@@ -112,9 +112,10 @@ M.override = {
     fg = "#82B1FF",
   },
   ["@property"] = {
+    fg = "ffffff",
     -- fg = "#F48FB1",
     -- fg = "#FF80AB",
-    fg = "#F06292",
+    -- fg = "#F06292",
     -- fg = "#EC407A",
     -- fg = "#ff4081",
   },
@@ -182,6 +183,16 @@ M.override = {
 
 -- @type HLTable
 M.add = {
+  ["@injection.content"] = {
+    bg = "#121212",
+  },
+  ["@keyword.surrealql"] = {
+    fg = "#F002D8",
+  },
+  ["@variable.parameter.surrealql"] = {
+    fg = "#F9C50B",
+  },
+
   NvimTreeOpenedFolderName = {
     fg = "green",
     bold = true,

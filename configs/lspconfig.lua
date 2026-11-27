@@ -6,6 +6,7 @@ local servers = {
   "svelte",
   "ts_ls",
   "cssls",
+  "astro",
   -- "rust_analyzer",
   "ruff",
   "ty",

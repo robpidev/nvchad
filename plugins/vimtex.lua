@@ -34,7 +34,7 @@ return {
       hover = { auto_open = false }, -- open previews with the keymap
       cache = true,                  -- reuse saved-buffer renders across sessions
       cache_dir = "aux",             -- <buffer-directory>/aux/latex-preview-cache/
-      render = { font_size = 8 },
+      render = { font_size = 10 },
       references = {
         enable = true,
       },
